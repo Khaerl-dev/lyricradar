@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Warm Studio Amber emblem: a music note under two radar waves. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- outer radar wave -->
+    <path
+        android:pathData="M86.89,42.03 A35,35 0 0 0 21.11,42.03"
+        android:strokeColor="#E5A93C"
+        android:strokeWidth="2.4"
+        android:strokeLineCap="round"
+        android:strokeAlpha="0.45" />
+
+    <!-- inner radar wave -->
+    <path
+        android:pathData="M78.27,42.16 A27,27 0 0 0 29.73,42.16"
+        android:strokeColor="#E5A93C"
+        android:strokeWidth="2.4"
+        android:strokeLineCap="round"
+        android:strokeAlpha="0.75" />
+
+    <!-- music note -->
+    <path
+        android:fillColor="#E5A93C"
+        android:pathData="M54,45.5c-1.6,0 -2.9,1.3 -2.9,2.9v21.2c-1.9,-1.2 -4.1,-1.9 -6.5,-1.9
+            c-6.5,0 -11.8,5.1 -11.8,11.3s5.3,11.3 11.8,11.3s11.8,-5.1 11.8,-11.3V58.8
+            c2.6,1.9 5.9,3.1 9.5,3.1c2.6,0 5.1,-0.7 7.2,-1.9c1.3,-0.8 1.8,-2.3 1.1,-3.6
+            c-0.7,-1.3 -2.3,-1.7 -3.6,-1c-1.4,0.8 -3.1,1.2 -4.8,1.2c-5.4,0 -9.8,-3.9 -9.8,-8.8
+            v-0.4C57,46.8 55.6,45.5 54,45.5z" />
+</vector>
